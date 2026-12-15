@@ -1,0 +1,727 @@
+/* ----- overrides of framework.css -----*/
+
+body {
+ background: #EBC280 url("img/background.jpg") repeat fixed center center;
+}
+#topbarNav :not(.lit):hover {
+ background: rgba(255,255,255,0.5);
+}
+#mainMenu:hover {
+ background-color: rgba(255,255,255,0.5);
+} 
+#navMenu:hover {
+ background-color: rgba(255,255,255,0.5);
+} 
+
+/* ----- main content area layout -----*/
+
+#main .content {
+ margin-bottom: 80px;
+ margin-left: auto;
+ margin-right: auto;
+ padding-left: 30px;
+ padding-right: 30px;
+ max-width: 800px
+}
+@media (max-width: 500px) {
+ #main .content :first-child {
+  margin-top: 0 !important;
+ }
+}
+
+/* ----- shell area layout -----*/
+
+#shell {
+ margin: auto;
+}
+#shell a {
+ color: black;
+ text-decoration: none;
+}
+#shell a:hover {
+ text-decoration: underline;
+}
+
+.badge {
+ position: relative;
+ float: left;
+ padding: 2px 2px 10px 2px;
+ line-height: normal;
+}
+.badge div {
+ text-align: center;
+}
+.badge a {
+ font-size: 1.2em;
+}
+.badge img {
+ border: 0;
+}
+.badgetext {
+ overflow: hidden;
+} 
+
+@media (max-width: 365px) {
+  #shell {
+   width: 316px; /* (73+6)*4 */
+  }
+  .badge img {
+   width: 85px;
+   height: 60px;
+  }
+  .badge .s160 {
+   width: 73px;
+   height: 73px;
+  }
+  .badgetext {
+   width: 73px; 
+   height: 45px; 
+  } 
+}
+@media (min-width: 366px) {
+  #shell {
+   width: 1162px; /* (160+6)*7 */
+  }
+  .badge img {
+   width: 170px;
+   height: 120px;
+  }
+  .badge .s160 {
+   width: 160px;
+   height: 160px;
+  }
+  .badgetext {
+   width: 160px; 
+   height: 40px;
+  } 
+  .badgetitle {
+   position: relative;
+   float: left;
+   padding: 2px 2px 10px 2px;  
+   font-size: 24px; 
+   width: 120px;
+  }
+}
+
+/* ----------------------------------------------------*/
+/* -- older stuff, not sure it is all still needed --*/
+/* ----------------------------------------------------*/
+
+/* ----- positioning -----*/
+
+.udr {
+ margin-bottom: 3px;
+}
+.udr2 {
+ margin-bottom: 9px;
+}
+.ovr {
+ margin-top: 3px;
+}
+.ovr2 {
+ margin-top: 9px;
+}
+.last {
+ margin-bottom: 0;
+ padding-bottom: 0;
+}
+.spacer {
+ clear: both;
+ float: left;
+ width: 1px;
+ height: 50px;
+}
+
+/* ----- text modifiction -----*/
+
+.huge {
+ font-size: 32px;
+}
+.large {
+ font-size: 22.4px;
+}
+.mono {
+ font: normal normal 16px 'Courier New', monospace;
+}
+.strong {
+ font: normal bold 16px Arial, Verdana, Helvetica, sans-serif;
+}
+.bright {
+ color: #B26639;
+}
+
+/* ----- forms -----*/
+
+#sizerText {
+ position: absolute; 
+ font: normal normal 16px Verdana, Arial, Helvetica, sans-serif;
+ visibility: hidden;
+}
+
+/* ----- messages -----*/
+
+#feedback {
+ display: none;
+ background-color: #ffffff;
+ border: 1px solid #808080;
+ border-radius: 3px;
+ color: #000000;
+ padding: 5px 8px 3px 5px;
+ margin: 4px auto 4px auto;
+ overflow: hidden;
+ text-align: left;
+}
+
+.emFixed {
+ float: none !important;
+ margin: 0 35px 4px 35px;
+ font-size: 110%;
+ padding: 2px 2px 4px 4px !important;
+}
+
+.buttons {
+ float: right;
+}
+.buttons img {
+ width: 17px;
+ height: 17px;
+ cursor: pointer;
+ margin-left: 3px;
+}
+.xButton {
+ background: url("img/gears.png") 0px -17px;
+}
+.downButton {
+ background: url("img/gears.png") -17px 0px;
+}
+.leftButton {
+ background: url("img/gears.png") -35px -17px;
+}
+.rightButton {
+ background: url("img/gears.png") -35px 0px;
+}
+
+/* ----- vertical centering -----*/
+
+.ctr1 {
+ width: 100%;
+ border-collapse: collapse;
+}
+.ctr2 {
+ padding: 0;
+ vertical-align: top;
+}
+.ctr3 {
+ padding: 0;
+}
+.ctr3IE {
+ padding: 0;
+}
+.ctr4 {
+ width: 528px;
+ margin: auto;
+}
+
+/* ----- titles -----*/
+
+.stripe {
+ background: transparent url("img/white.png");
+ clear: both;
+ padding: 0.1em 0 0 0.3em;
+ margin: 0.3em 0;
+ line-height: normal;
+ border-radius: 3px;
+}
+
+/* ----- layout -----*/
+
+#layout {
+ margin: auto;
+ margin-top: 4px;
+ position: relative;
+}
+.lwide {
+ width: 996px; /*=768+228*/
+}
+
+/* phone/tablet sizes, css widths at size-17
+ but 768 is as big as we get for lnarrow
+320
+360
+375
+411
+414
+568
+640
+667
+731
+736
+768
+812
+823
+1024
+1366
+*/
+
+@media (max-width: 359px) {
+  .lnarrow {
+   width: 303px;
+  }
+  #main {
+   float: left;
+   width: 303px;
+   padding: 0;
+   margin: 0;
+  }
+}
+@media (min-width: 360px) and (max-width: 374px) {
+  .lnarrow {
+   width: 343px;
+  }
+  #main {
+   float: left;
+   width: 343px;
+   padding: 0;
+   margin: 0;
+  }
+}
+@media (min-width: 375px) and (max-width: 410px) {
+  .lnarrow {
+   width: 358px;
+  }
+  #main {
+   float: left;
+   width: 358px;
+   padding: 0;
+   margin: 0;
+  }
+}
+@media (min-width: 411px) and (max-width: 413px) {
+  .lnarrow {
+   width: 394px;
+  }
+  #main {
+   float: left;
+   width: 394px;
+   padding: 0;
+   margin: 0;
+  }
+}
+@media (min-width: 414px) and (max-width: 567px) {
+  .lnarrow {
+   width: 397px;
+  }
+  #main {
+   float: left;
+   width: 397px;
+   padding: 0;
+   margin: 0;
+  }
+}
+@media (min-width: 568px) and (max-width: 639px) {
+  .lnarrow {
+   width: 551px;
+  }
+  #main {
+   float: left;
+   width: 551px;
+   padding: 0;
+   margin: 0;
+  }
+}
+@media (min-width: 640px) and (max-width: 666px) {
+  .lnarrow {
+   width: 623px;
+  }
+  #main {
+   float: left;
+   width: 623px;
+   padding: 0;
+   margin: 0;
+  }
+}
+@media (min-width: 667px) and (max-width: 730px) {
+  .lnarrow {
+   width: 650px;
+  }
+  #main {
+   float: left;
+   width: 650px;
+   padding: 0;
+   margin: 0;
+  }
+}
+@media (min-width: 731px) and (max-width: 735px) {
+  .lnarrow {
+   width: 714px;
+  }
+  #main {
+   float: left;
+   width: 714px;
+   padding: 0;
+   margin: 0;
+  }
+}
+@media (min-width: 736px) and (max-width: 767px) {
+  .lnarrow {
+   width: 719px;
+  }
+  #main {
+   float: left;
+   width: 719px;
+   padding: 0;
+   margin: 0;
+  }
+}
+@media (min-width: 768px) and (max-width: 811px) {
+  .lnarrow {
+   width: 751px;
+  }
+  #main {
+   float: left;
+   width: 751px;
+   padding: 0;
+   margin: 0;
+  }
+}
+@media (min-width: 812px) {
+  .lnarrow {
+   width: 768px;
+  }
+  #main {
+   float: left;
+   width: 768px;
+   padding: 0;
+   margin: 0;
+  }
+}
+
+#main .outer-title {
+ background: transparent url("img/grey.png");
+ float: left;
+ border-radius: 3px;
+ padding: 5px 7px 6px 7px;
+ margin: 0 0 4px 4px;
+ color: #ffffff;
+ font: normal normal 14.4px Arial, Verdana, Helvetica, sans-serif;
+}
+#main .outer-title input[type="text"] {
+ border: 1px transparent;
+ color: #ffffff;
+}
+#main img {
+ border: 0;
+}
+
+/* ----- content -----*/
+
+#main .content {
+ clear: both;
+ background-color: #ffffff;
+ border: 1px solid #808080;
+ border-radius: 3px;
+ color: #000000;
+ padding: 5px 8px 3px 5px;
+ margin: 0 4px 4px 4px;
+}
+#main .content .body {
+ overflow: hidden; /* supports poetry horizontal center */
+}
+#main .content .inner-title {
+ font: 24px Arial, Verdana, Helvetica, sans-serif;
+ margin: 0 0 9.6px 4px;
+ position: relative;
+}
+#main .content h1 {
+ margin-left: 9.6px;
+}
+#main .content p {
+ margin: 16px 9.6px;
+ text-align: justify;
+ line-height: 1.4;
+}
+#main .content ul {
+ margin: 16px 9.6px 0 0;
+ padding: 0 0 0 27px;
+}
+#main .content li {
+ margin: 9.6px 0 0 0;
+ line-height: 1.4;
+}
+#main .content pre {
+ border: 1px dotted #808080;
+ border-radius: 3px;
+ overflow: auto;
+ padding: 1px 1px 2px 2px;
+ -moz-tab-size: 8;
+ -o-tab-size: 8;
+ tab-size: 8;
+}
+#main .content pre b {
+ color: #006699
+}
+#main .content pre b {
+ color: #006699
+}
+#main .content .poetry {
+ float: left;
+ position: relative;
+ left: 50%;
+}
+#main .content .poetry div {
+ float: left;
+ position: relative;
+ left: -50%;
+}
+#main .content .poetry p {
+ white-space: pre;
+}
+#main .content .natural {
+ white-space: pre;
+}
+#main .content .natural:first-line {
+ line-height: 0;
+}
+#main .content blockquote {
+ border: 10px solid transparent;
+ border-left-color: #c0c0c0; 
+ margin: 16px 0 0 10px;
+ padding: 0 0 0 4px;
+}
+#main .content blockquote p:first-child
+{ 
+ margin-top: 0;
+}
+#main .content blockquote p:last-child
+{ 
+ margin-bottom: 0;
+}
+
+/* ----- duplicated most of above because blog no longer is #main .content -----*/
+
+#contentArea .contentBox {
+ max-width: 1220px;
+}
+#contentArea .contentBox h1 {
+ margin-left: 9.6px;
+}
+#contentArea .contentBox p {
+ margin: 16px 9.6px;
+ text-align: justify;
+ line-height: 1.4;
+ max-width: 1200px;
+}
+#contentArea .contentBox ul {
+ margin: 16px 9.6px 0 0;
+ padding: 0 0 0 27px;
+}
+#contentArea .contentBox li {
+ margin: 9.6px 0 0 0;
+ line-height: 1.4;
+}
+#contentArea .contentBox pre {
+ border: 1px dotted #808080;
+ border-radius: 3px;
+ overflow: auto;
+ padding: 1px 1px 2px 2px;
+ -moz-tab-size: 8;
+ -o-tab-size: 8;
+ tab-size: 8;
+ max-width: 1200px;
+ margin-left: 9.6px;
+ font-size: 14px;
+}
+#contentArea .contentBox pre b {
+ color: #006699
+}
+#contentArea .contentBox pre b {
+ color: #006699
+}
+#contentArea .contentBox .poetry {
+ float: left;
+ position: relative;
+ left: 50%;
+}
+#contentArea .contentBox .poetry div {
+ float: left;
+ position: relative;
+ left: -50%;
+}
+#contentArea .contentBox .poetry p {
+ white-space: pre;
+}
+#contentArea .contentBox .natural {
+ white-space: pre;
+}
+#contentArea .contentBox .natural:first-line {
+ line-height: 0;
+}
+#contentArea .contentBox blockquote {
+ max-width: 800px;
+ border: 10px solid transparent;
+ border-left-color: #c0c0c0; 
+ margin: 16px 0 0 10px;
+ padding: 0 0 0 4px;
+}
+#contentArea .contentBox blockquote p:first-child
+{ 
+ margin-top: 0;
+}
+#contentArea .contentBox blockquote p:last-child
+{ 
+ margin-bottom: 0;
+}
+#contentArea .contentBox .googleMap
+{ 
+ text-align: center;
+}
+
+/* ----- search -----*/
+
+.searcher {
+ background-color: #fff;
+ border-radius: 3px;
+}
+.searcher table {
+ width: 100%;
+ border-collapse: collapse;
+}
+.searcher td {
+ vertical-align: middle;
+}
+.searcher .box {
+ border: 0;
+ width: 100%;
+}
+.searcher .btn {
+ background: url("img/search.png") no-repeat left center;
+ width: 16px;
+ border: 0;
+ cursor: pointer;
+}
+
+.imagesource {
+ background: url("img/grey.png") repeat scroll 0% 0% transparent;
+}
+
+/* ----- content -----*/
+
+@media (max-width: 365px) {
+  .googleMap iframe {
+   width: 292px;
+   height: 350px;
+   border: 0;
+  }
+}
+@media (min-width: 366px) and (max-width: 579px) {
+  .googleMap iframe {
+   width: 547px;
+   height: 350px;
+   border: 0;
+  }
+}
+@media (min-width: 580px) {
+  .googleMap iframe {
+   width: 745px;
+   height: 350px;
+   border: 0;
+  }
+}
+
+.googleMap a {
+ position: relative;
+ top: -8px;
+ font-size: 12.8px;
+}
+
+.gallery
+{
+ display: block;
+ margin: auto;
+ text-align: center;
+}
+.titlebox
+{
+ display: inline-block;
+}
+.centered
+{
+ display: block;
+ margin: auto;
+ text-align: center;
+}
+.floated
+{
+ clear: both;
+ float: left;
+ padding: 4.8px 8px 3.2px 8px;
+} 
+.sandbag {
+ clear: both;
+ height: 1px;
+ margin-bottom: 9.6px;
+}
+
+/* ----- access -----*/
+
+.publicCloned {
+ background: url("img/access.png") no-repeat scroll -26px -13px transparent;
+ width: 13px;
+ height: 13px;
+}
+.publicClonedStale {
+ background: url("img/access.png") no-repeat scroll -13px -13px transparent;
+ width: 13px;
+ height: 13px;
+}
+.public {
+ background: url("img/access.png") no-repeat scroll 0px 0px transparent;
+ width: 13px;
+ height: 13px;
+}
+.protected {
+ background: url("img/access.png") no-repeat scroll -13px 0px transparent;
+ width: 13px;
+ height: 13px;
+}
+.private {
+ background: url("img/access.png") no-repeat scroll 0px -13px transparent;
+ width: 13px;
+ height: 13px;
+}
+
+/* ----- query -----*/
+
+#query_hover {
+ visibility: hidden;
+ position: fixed;
+ top: 0;
+ left: 0;
+ height: 100%;
+ width: 100%;
+ z-index: 1001;
+ background: rgb(0, 0, 0);
+ background: rgba(0, 0, 0, .8);
+}
+
+#query_hover_holder {
+ display: table-cell;
+ vertical-align: middle;
+ text-align: center;
+}
+
+#query_hover_text {
+ background-color: #ffffff;
+ border: 1px solid #808080;
+ border-radius: 3px;
+ color: #000000;
+ padding: 0 12px 0 12px;
+ text-align: left;
+}
+
+#query_hover_text a {
+ text-decoration: none;
+ font-size: 24px;
+}
+
+/* ----- end -----*/
